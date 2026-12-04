@@ -158,6 +158,7 @@ export const sidebar: DefaultTheme.Config['sidebar'] = {
       collapsed: false,
       items: [
         { text: 'swcsm 驱动交叉编译', link: '/pit/swcsm-cross-compile' },
+        { text: 'swcsm 驱动 Docker 离线打包', link: '/pit/swcsm-docker-image' },
         { text: '根文件系统同步', link: '/pit/rootfs' },
         { text: 'OpenSSH / OpenSSL 升级', link: '/pit/openssh' },
         { text: 'SSH 白名单防火墙', link: '/pit/firewall' },
